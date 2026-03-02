@@ -1,0 +1,27 @@
+# Environment / secrets
+.env
+
+# Generated database
+articles.db
+
+# Generated audio files
+audio/
+
+# Generated playlist
+radio_playlist.m3u
+
+# Logs
+*.log
+*.log.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+*.code-workspace
